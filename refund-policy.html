@@ -1,0 +1,1413 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Politique de retour — WDESHSW</title><meta name="description" content="WDESHSW online catalogue."><meta property="og:title" content="Nous créons votre confort"><meta property="og:description" content="Nous créons votre confort"><link rel="icon" type="image/png" href="favicon.png"><link rel="shortcut icon" href="favicon.ico"><style>
+:root{--bg:#f6f1e9;--paper:rgba(255,255,255,.74);--ink:#171717;--muted:#6f6a64;--line:rgba(43,37,29,.10);--gold:#c7a46a;--radius:26px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Arial,sans-serif;background:linear-gradient(rgba(247,243,237,.82),rgba(247,243,237,.82)),url("background-site.jpg") center top/cover no-repeat fixed;color:var(--ink);-webkit-font-smoothing:antialiased}a{text-decoration:none;color:inherit}img{max-width:100%;display:block}.container{width:min(1160px,calc(100% - 36px));margin:0 auto}
+.header{position:sticky;top:0;z-index:30;background:rgba(250,247,242,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.7)}.header-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;font-weight:760;letter-spacing:.04em}.logo{width:34px;height:34px;object-fit:contain}.nav{display:flex;align-items:center;gap:26px;color:#56514b;font-size:14px}.nav a.active,.nav a:hover{color:#111}.cart-pill{border:0;background:#171717;color:#fff;border-radius:999px;padding:11px 16px;font-weight:650;cursor:pointer}.menu{display:none;border:0;background:transparent;font-size:22px}
+.hero{padding:88px 0 58px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}.kicker{display:inline-flex;gap:9px;align-items:center;padding:9px 14px;background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.72);border-radius:999px;color:#756d62;font-size:13px;margin-bottom:22px}.kicker:before{content:"";width:7px;height:7px;background:var(--gold);border-radius:50%}h1{font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.06em;margin:0 0 22px;font-weight:650}.lead{font-size:20px;line-height:1.65;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;min-height:46px;padding:0 20px;font-weight:650;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.62)}.btn.primary{background:#171717;color:#fff;border-color:#171717}.hero-card{border-radius:34px;overflow:hidden;background:rgba(255,255,255,.64);border:1px solid rgba(255,255,255,.72);box-shadow:0 24px 70px rgba(20,20,20,.07)}.hero-card img{height:430px;width:100%;object-fit:cover}
+.section{padding:64px 0}.section-head{max-width:720px;margin:0 auto 34px;text-align:center}.section-head h2{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.045em;margin:0 0 14px;font-weight:620}.section-head p{color:var(--muted);font-size:17px;line-height:1.65}.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 26px}.filter{border:0;border-radius:999px;padding:10px 15px;cursor:pointer;background:rgba(255,255,255,.62);color:#4d4842}.filter.active{background:#171717;color:#fff}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{border-radius:28px;overflow:hidden;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.75);box-shadow:0 18px 52px rgba(20,20,20,.045)}.product img{height:210px;width:100%;object-fit:cover}.product-body{padding:22px}.product h3{font-size:21px;letter-spacing:-.025em;margin:0 0 8px}.product p{color:var(--muted);line-height:1.55;margin:0 0 18px}.product-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}.price{font-weight:760;font-size:20px}.add{border:0;background:#171717;color:#fff;border-radius:999px;padding:11px 15px;font-weight:650;cursor:pointer}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.info-card,.page-card{background:rgba(255,255,255,.70);border:1px solid rgba(255,255,255,.78);box-shadow:0 22px 62px rgba(20,20,20,.045)}.info-card{padding:28px;border-radius:28px}.info-card h3{font-size:22px;margin:0 0 10px}.info-card p{color:var(--muted);line-height:1.6}.page{padding:78px 0}.page-card{max-width:920px;margin:0 auto;border-radius:32px;padding:42px}.page-card h1{font-size:clamp(38px,5vw,62px)}.page-card h2{font-size:26px;margin:30px 0 10px}.page-card p,.page-card li{color:var(--muted);line-height:1.72}.legal-list{display:grid;gap:10px;margin-top:20px}.legal-row{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding:11px 0}
+.footer{padding:34px 0 42px}.footer-inner{border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;gap:20px;color:#7a746d;font-size:13px}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:rgba(0,0,0,.34);display:none;align-items:center;justify-content:center;z-index:60;padding:18px}.modal.open{display:flex}.modal-box{width:min(520px,100%);background:#fffaf2;border-radius:26px;padding:26px;box-shadow:0 24px 80px rgba(0,0,0,.18)}.modal-head{display:flex;align-items:center;justify-content:space-between}.close{border:0;background:#eee7dd;border-radius:999px;width:34px;height:34px;cursor:pointer}.cart-items{display:grid;gap:12px;margin:18px 0}.cart-item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;color:#58524b}.total{font-weight:760;font-size:20px;text-align:right;margin:12px 0 18px}.form{display:grid;gap:12px}.input,textarea{width:100%;border:1px solid var(--line);border-radius:16px;padding:13px 14px;background:#fff;font:inherit}textarea{min-height:110px;resize:vertical}.success{display:none;color:#1d7f45;font-weight:650;margin-top:12px}.success.visible{display:block}
+@media(max-width:900px){.hero-grid,.product-grid,.info-grid{grid-template-columns:1fr}.hero-card img{height:300px}.nav{display:none;position:absolute;left:18px;right:18px;top:72px;padding:18px;background:#fffaf2;border-radius:22px;flex-direction:column;align-items:flex-start}.nav.open{display:flex}.menu{display:block}.footer-inner{flex-direction:column}}
+
+/* V40 richer content sections */
+.split-section{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.rich-panel{padding:34px;border-radius:30px;background:rgba(255,255,255,.70);border:1px solid rgba(255,255,255,.78);box-shadow:0 22px 62px rgba(20,20,20,.045)}
+.rich-panel h2,.rich-panel h3{letter-spacing:-.035em;margin-top:0}
+.rich-panel p{color:var(--muted);line-height:1.7}
+.feature-list{display:grid;gap:12px;margin-top:20px}
+.feature-item{display:flex;gap:12px;align-items:flex-start;color:var(--muted);line-height:1.6}
+.feature-item:before{content:"";flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:9px}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.stat{padding:20px;border-radius:22px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.76)}
+.stat strong{display:block;font-size:24px;letter-spacing:-.035em}
+.stat span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.faq{display:grid;gap:14px;margin-top:24px}
+.faq details{background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.78);border-radius:20px;padding:18px 20px}
+.faq summary{cursor:pointer;font-weight:680}
+.faq p{margin:12px 0 0;color:var(--muted);line-height:1.65}
+.category-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.category-strip .mini-card{padding:22px;border-radius:24px;background:rgba(255,255,255,.64);border:1px solid rgba(255,255,255,.76)}
+.category-strip h3{margin:0 0 8px}
+.category-strip p{margin:0;color:var(--muted);line-height:1.55}
+.policy-index{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:22px 0 28px}
+.policy-index a{padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.76);font-weight:650}
+.notice-box{padding:20px;border-radius:22px;background:rgba(199,164,106,.10);border:1px solid rgba(199,164,106,.25);color:#615743;line-height:1.65}
+@media(max-width:900px){.split-section,.stats-row,.category-strip,.policy-index{grid-template-columns:1fr}}
+
+
+/* V41 individual product images */
+.product img{
+  height:230px!important;
+  object-fit:cover!important;
+  background:#f4eee6!important;
+}
+.hero-card img{
+  object-fit:cover!important;
+}
+@media(max-width:900px){
+  .product img{height:260px!important}
+}
+
+
+/* V42 clearer product catalogue */
+.product{
+  display:flex!important;
+  flex-direction:column!important;
+}
+.product-body{
+  display:flex!important;
+  flex-direction:column!important;
+  min-height:300px!important;
+}
+.product h3{
+  font-size:20px!important;
+  margin-bottom:7px!important;
+}
+.product p{
+  font-size:14.5px!important;
+  line-height:1.55!important;
+}
+.product-meta{
+  margin:12px 0 16px;
+  padding:12px 13px;
+  border-radius:18px;
+  background:rgba(247,243,237,.82);
+  border:1px solid rgba(43,37,29,.08);
+}
+.product-meta strong{
+  display:block;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:#8b7a62;
+  margin-bottom:8px;
+}
+.include-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+}
+.include-list span{
+  display:inline-flex;
+  padding:6px 9px;
+  border-radius:999px;
+  background:#fff;
+  border:1px solid rgba(43,37,29,.08);
+  color:#5f574d;
+  font-size:12.5px;
+  line-height:1;
+}
+.product-note{
+  color:#756d62;
+  font-size:13px;
+  line-height:1.45;
+  margin:0 0 16px;
+}
+.product-foot{
+  margin-top:auto!important;
+  padding-top:6px;
+}
+.price-wrap{
+  display:grid;
+  gap:2px;
+}
+.price-label{
+  color:#82776b;
+  font-size:12px;
+}
+.add{
+  font-size:13px!important;
+  padding:12px 16px!important;
+  white-space:nowrap;
+}
+.catalogue-explainer{
+  max-width:960px;
+  margin:0 auto 28px;
+  padding:22px 24px;
+  border-radius:26px;
+  background:rgba(255,255,255,.70);
+  border:1px solid rgba(255,255,255,.78);
+  box-shadow:0 14px 42px rgba(20,20,20,.035);
+}
+.catalogue-explainer h2{
+  margin:0 0 8px;
+  font-size:24px;
+  letter-spacing:-.03em;
+}
+.catalogue-explainer p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.65;
+}
+@media(max-width:900px){
+  .product-body{min-height:auto!important}
+}
+
+
+/* V43 cleaner price positioning */
+.price-label{
+  font-size:12px!important;
+  color:#81766b!important;
+}
+.price{
+  font-size:22px!important;
+  letter-spacing:-.03em!important;
+}
+.price-note-global{
+  max-width:960px;
+  margin:18px auto 0;
+  color:#756d62;
+  font-size:14px;
+  line-height:1.6;
+  text-align:center;
+}
+
+
+/* V44 product clarity and digital bundle note */
+.product-type-badge{
+  display:inline-flex;
+  align-items:center;
+  width:max-content;
+  margin:0 0 10px;
+  padding:6px 10px;
+  border-radius:999px;
+  background:rgba(199,164,106,.12);
+  border:1px solid rgba(199,164,106,.28);
+  color:#7b6541;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+.product.digital-product .product-type-badge{
+  background:rgba(56,98,167,.10);
+  border-color:rgba(56,98,167,.20);
+  color:#335a94;
+}
+.product.digital-product .product-meta{
+  background:rgba(245,248,253,.86)!important;
+}
+.product-note strong{
+  color:#171717;
+  font-weight:750;
+}
+.digital-info-box{
+  max-width:960px;
+  margin:18px auto 30px;
+  padding:20px 22px;
+  border-radius:24px;
+  background:rgba(245,248,253,.82);
+  border:1px solid rgba(56,98,167,.14);
+  color:#58616f;
+  line-height:1.65;
+  box-shadow:0 14px 42px rgba(20,20,20,.025);
+}
+.digital-info-box strong{
+  color:#25324a;
+}
+
+
+/* V45 working filter buttons */
+.filter{
+  cursor:pointer!important;
+  user-select:none!important;
+  transition:background .18s ease,color .18s ease,transform .18s ease!important;
+}
+.filter:hover{
+  transform:translateY(-1px);
+}
+.filter.active{
+  background:#171717!important;
+  color:#fff!important;
+}
+.product[hidden]{
+  display:none!important;
+}
+
+
+/* V47 language switcher */
+.lang-switch{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  padding:5px;
+  border-radius:999px;
+  background:rgba(255,255,255,.66);
+  border:1px solid rgba(255,255,255,.78);
+}
+.lang-btn{
+  border:0;
+  cursor:pointer;
+  border-radius:999px;
+  padding:7px 10px;
+  background:transparent;
+  color:#5f574d;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+.lang-btn.active{
+  background:#171717;
+  color:#fff;
+}
+@media(max-width:900px){
+  .header-inner{gap:10px}
+  .lang-switch{order:3}
+}
+
+
+/* V48 cleaner hero: remove statistic tiles */
+.hero-note{
+  margin-top:22px;
+  color:#746b61;
+  font-size:14px;
+  letter-spacing:.01em;
+}
+.stats-row{
+  display:none!important;
+}
+
+
+/* V50 home hero image placement */
+.hero-grid{
+  grid-template-columns:minmax(0,.92fr) minmax(420px,.78fr)!important;
+  gap:64px!important;
+}
+.hero-slogan-card{
+  width:min(520px,100%)!important;
+  justify-self:center!important;
+  border-radius:36px!important;
+  background:rgba(255,255,255,.50)!important;
+  padding:0!important;
+  box-shadow:0 30px 90px rgba(72,55,36,.10)!important;
+}
+.hero-slogan-card img{
+  width:100%!important;
+  height:auto!important;
+  max-height:720px!important;
+  object-fit:cover!important;
+  border-radius:36px!important;
+}
+@media(max-width:900px){
+  .hero-grid{
+    grid-template-columns:1fr!important;
+    gap:32px!important;
+  }
+  .hero-slogan-card{
+    width:min(460px,100%)!important;
+  }
+}
+
+
+/* V51 clear contact success message */
+.success{
+  display:none!important;
+  margin-top:16px!important;
+  padding:16px 18px!important;
+  border-radius:18px!important;
+  background:rgba(35,132,78,.10)!important;
+  border:1px solid rgba(35,132,78,.22)!important;
+  color:#1d7f45!important;
+  font-weight:750!important;
+  line-height:1.45!important;
+}
+.success.visible{
+  display:block!important;
+}
+.form.submitted input,
+.form.submitted textarea{
+  border-color:rgba(35,132,78,.24)!important;
+}
+
+
+/* V52 refined homepage customer experience section */
+.refined-service-section{
+  padding-top:42px!important;
+}
+.service-layout{
+  display:grid;
+  grid-template-columns:.82fr 1.18fr;
+  gap:28px;
+  align-items:stretch;
+  border-radius:36px;
+  padding:36px;
+  background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.46));
+  border:1px solid rgba(255,255,255,.78);
+  box-shadow:0 24px 70px rgba(20,20,20,.045);
+}
+.service-intro{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.eyebrow-line{
+  display:inline-flex;
+  width:max-content;
+  margin-bottom:18px;
+  color:#8b7653;
+  font-size:12px;
+  font-weight:760;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.service-intro h2{
+  margin:0 0 16px;
+  font-size:clamp(34px,4vw,56px);
+  line-height:1.04;
+  letter-spacing:-.05em;
+  font-weight:620;
+}
+.service-intro p{
+  margin:0;
+  color:#70685f;
+  font-size:17px;
+  line-height:1.7;
+}
+.service-flow{
+  display:grid;
+  gap:12px;
+}
+.service-step{
+  display:grid;
+  grid-template-columns:54px 1fr;
+  gap:18px;
+  align-items:start;
+  padding:22px;
+  border-radius:24px;
+  background:rgba(255,255,255,.64);
+  border:1px solid rgba(255,255,255,.78);
+}
+.service-step span{
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:#171717;
+  color:#fff;
+  font-size:13px;
+  font-weight:760;
+}
+.service-step h3{
+  margin:0 0 7px;
+  font-size:20px;
+  letter-spacing:-.025em;
+}
+.service-step p{
+  margin:0;
+  color:#746c63;
+  line-height:1.6;
+}
+@media(max-width:900px){
+  .service-layout{
+    grid-template-columns:1fr;
+    padding:24px;
+  }
+}
+
+
+
+/* V53 brand story section */
+.story-section{padding-top:10px}
+.story-figure{margin:0 auto 34px;max-width:1120px;border-radius:36px;overflow:hidden;box-shadow:0 28px 90px rgba(72,55,36,.10)}
+.story-figure img{display:block;width:100%;height:auto}
+.story-copy{max-width:940px;margin:0 auto;text-align:left}
+.story-title{font-size:clamp(32px,4.6vw,56px);line-height:1.06;letter-spacing:-.042em;margin:0 0 18px;color:#171413}
+.story-copy p{font-size:18px;line-height:1.9;color:#6e665e;margin:0 0 18px}
+.story-signature{display:inline-block;margin-top:10px;font-size:19px;font-weight:700;color:#342720;letter-spacing:-.02em}
+@media(max-width:900px){
+  .story-figure{border-radius:24px;margin-bottom:24px}
+  .story-copy{max-width:100%}
+  .story-copy p{font-size:16px;line-height:1.82}
+  .story-signature{font-size:18px}
+}
+
+/* V54 customer-use image section */
+.customer-use-image-section{
+  padding-top:36px!important;
+  padding-bottom:46px!important;
+}
+.customer-use-image{
+  margin:0 auto;
+  max-width:1180px;
+  overflow:hidden;
+  border-radius:34px;
+  background:rgba(255,255,255,.58);
+  border:1px solid rgba(255,255,255,.78);
+  box-shadow:0 28px 90px rgba(72,55,36,.10);
+}
+.customer-use-image img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+@media(max-width:900px){
+  .customer-use-image{
+    border-radius:24px;
+  }
+}
+
+
+/* V55 complete ecommerce structure */
+.product-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:999px;
+  min-height:38px;
+  padding:0 14px;
+  font-weight:700;
+  font-size:13px;
+  background:rgba(255,255,255,.82);
+  border:1px solid rgba(43,37,29,.10);
+  color:#171717;
+}
+.product-foot{
+  gap:10px!important;
+  flex-wrap:wrap;
+}
+.product-actions{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.detail-hero{
+  padding:76px 0 40px;
+}
+.detail-layout{
+  display:grid;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+  gap:42px;
+  align-items:start;
+}
+.detail-image{
+  border-radius:34px;
+  overflow:hidden;
+  background:rgba(255,255,255,.70);
+  border:1px solid rgba(255,255,255,.82);
+  box-shadow:0 24px 70px rgba(20,20,20,.06);
+}
+.detail-image img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+.detail-panel{
+  padding:36px;
+  border-radius:34px;
+  background:rgba(255,255,255,.72);
+  border:1px solid rgba(255,255,255,.82);
+  box-shadow:0 24px 70px rgba(20,20,20,.045);
+}
+.detail-panel h1{
+  font-size:clamp(40px,5vw,68px);
+  margin-bottom:16px;
+}
+.detail-price{
+  font-size:30px;
+  font-weight:760;
+  letter-spacing:-.035em;
+  margin:18px 0 4px;
+}
+.detail-muted{
+  color:var(--muted);
+  line-height:1.72;
+}
+.detail-badges{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin:18px 0;
+}
+.detail-badge{
+  display:inline-flex;
+  padding:8px 11px;
+  border-radius:999px;
+  background:rgba(199,164,106,.12);
+  border:1px solid rgba(199,164,106,.24);
+  color:#7b6541;
+  font-size:12px;
+  font-weight:760;
+}
+.detail-section{
+  padding:28px;
+  border-radius:28px;
+  background:rgba(255,255,255,.66);
+  border:1px solid rgba(255,255,255,.80);
+  margin-top:18px;
+}
+.detail-section h2{
+  margin:0 0 12px;
+  font-size:24px;
+}
+.clean-list{
+  display:grid;
+  gap:10px;
+  padding:0;
+  margin:0;
+  list-style:none;
+}
+.clean-list li{
+  display:flex;
+  gap:10px;
+  color:#675f56;
+  line-height:1.55;
+}
+.clean-list li:before{
+  content:"";
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--gold);
+  margin-top:9px;
+  flex:0 0 auto;
+}
+.policy-grid{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0,1fr));
+  gap:18px;
+  margin-top:24px;
+}
+.policy-card{
+  padding:24px;
+  border-radius:24px;
+  background:rgba(255,255,255,.66);
+  border:1px solid rgba(255,255,255,.80);
+}
+.policy-card h2{
+  margin:0 0 10px;
+  font-size:24px;
+}
+.policy-card p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.68;
+}
+.faq-list{
+  display:grid;
+  gap:14px;
+  margin-top:26px;
+}
+.faq-list details{
+  border-radius:22px;
+  background:rgba(255,255,255,.70);
+  border:1px solid rgba(255,255,255,.82);
+  padding:20px 22px;
+}
+.faq-list summary{
+  cursor:pointer;
+  font-weight:760;
+  font-size:18px;
+}
+.faq-list p{
+  color:var(--muted);
+  line-height:1.68;
+  margin:12px 0 0;
+}
+.business-band{
+  margin-top:32px;
+  padding:28px;
+  border-radius:30px;
+  background:linear-gradient(135deg,rgba(255,255,255,.76),rgba(255,255,255,.50));
+  border:1px solid rgba(255,255,255,.82);
+  box-shadow:0 22px 62px rgba(20,20,20,.04);
+}
+.business-band h2{
+  margin:0 0 12px;
+  letter-spacing:-.035em;
+}
+.business-band p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.72;
+}
+@media(max-width:900px){
+  .detail-layout,.policy-grid{
+    grid-template-columns:1fr;
+  }
+  .detail-panel{
+    padding:24px;
+  }
+}
+
+
+/* V56 fixed support chat */
+.support-chat{
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  z-index:90;
+  font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Arial,sans-serif;
+}
+.chat-toggle{
+  width:62px;
+  height:62px;
+  border-radius:50%;
+  border:0;
+  cursor:pointer;
+  background:#171717;
+  color:#fff;
+  box-shadow:0 18px 44px rgba(20,20,20,.22);
+  display:grid;
+  place-items:center;
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.chat-toggle:hover{
+  transform:translateY(-2px);
+  box-shadow:0 22px 54px rgba(20,20,20,.26);
+}
+.chat-toggle svg{
+  width:26px;
+  height:26px;
+}
+.chat-window{
+  position:absolute;
+  right:0;
+  bottom:78px;
+  width:min(360px,calc(100vw - 32px));
+  overflow:hidden;
+  border-radius:28px;
+  background:rgba(255,255,255,.96);
+  border:1px solid rgba(255,255,255,.86);
+  box-shadow:0 28px 90px rgba(20,20,20,.18);
+  transform:translateY(12px) scale(.98);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .2s ease, transform .2s ease;
+}
+.support-chat.open .chat-window{
+  opacity:1;
+  pointer-events:auto;
+  transform:translateY(0) scale(1);
+}
+.chat-header{
+  padding:18px 20px;
+  background:linear-gradient(135deg,#171717,#2a2825);
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.chat-title{
+  display:grid;
+  gap:3px;
+}
+.chat-title strong{
+  font-size:15px;
+  letter-spacing:-.01em;
+}
+.chat-title span{
+  font-size:12px;
+  color:rgba(255,255,255,.72);
+}
+.chat-close{
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  border:0;
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  cursor:pointer;
+}
+.chat-body{
+  padding:18px;
+  min-height:220px;
+  max-height:320px;
+  overflow:auto;
+  background:linear-gradient(180deg,rgba(250,247,242,.68),rgba(255,255,255,.96));
+}
+.chat-message{
+  width:max-content;
+  max-width:88%;
+  padding:12px 14px;
+  border-radius:18px;
+  margin:0 0 10px;
+  font-size:14px;
+  line-height:1.45;
+}
+.chat-message.bot{
+  background:#f0ebe4;
+  color:#2a2520;
+  border-bottom-left-radius:6px;
+}
+.chat-message.user{
+  margin-left:auto;
+  background:#171717;
+  color:#fff;
+  border-bottom-right-radius:6px;
+}
+.chat-form{
+  display:flex;
+  gap:8px;
+  padding:12px;
+  border-top:1px solid rgba(43,37,29,.08);
+  background:#fff;
+}
+.chat-input{
+  flex:1;
+  min-width:0;
+  border:1px solid rgba(43,37,29,.12);
+  border-radius:999px;
+  padding:12px 14px;
+  font:inherit;
+  outline:none;
+  background:#faf8f5;
+}
+.chat-input:focus{
+  border-color:rgba(23,23,23,.34);
+}
+.chat-send{
+  border:0;
+  border-radius:999px;
+  background:#171717;
+  color:#fff;
+  padding:0 16px;
+  font-weight:750;
+  cursor:pointer;
+}
+@media(max-width:640px){
+  .support-chat{
+    right:16px;
+    bottom:16px;
+  }
+  .chat-toggle{
+    width:58px;
+    height:58px;
+  }
+}
+
+
+/* V57 final polish */
+.trust-section{
+  padding-top:34px!important;
+  padding-bottom:70px!important;
+}
+.trust-panel{
+  max-width:1060px;
+  margin:0 auto;
+  padding:34px;
+  border-radius:34px;
+  background:linear-gradient(135deg,rgba(255,255,255,.76),rgba(255,255,255,.52));
+  border:1px solid rgba(255,255,255,.82);
+  box-shadow:0 24px 70px rgba(20,20,20,.045);
+}
+.trust-panel h2{
+  margin:0 0 12px;
+  font-size:clamp(30px,4vw,50px);
+  line-height:1.08;
+  letter-spacing:-.045em;
+}
+.trust-panel>p{
+  max-width:680px;
+  margin:0;
+  color:#6d655c;
+  font-size:17px;
+  line-height:1.7;
+}
+.trust-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-top:24px;
+}
+.trust-item{
+  padding:20px;
+  border-radius:22px;
+  background:rgba(255,255,255,.66);
+  border:1px solid rgba(255,255,255,.82);
+}
+.trust-item strong{
+  display:block;
+  margin-bottom:7px;
+  font-size:16px;
+}
+.trust-item span{
+  display:block;
+  color:#746c63;
+  font-size:14px;
+  line-height:1.55;
+}
+.legal-fr-note{
+  padding:18px 20px;
+  border-radius:22px;
+  background:rgba(199,164,106,.10);
+  border:1px solid rgba(199,164,106,.22);
+  color:#645741;
+  line-height:1.65;
+  margin:20px 0 24px;
+}
+@media(max-width:900px){
+  .trust-grid{grid-template-columns:1fr}
+  .trust-panel{padding:24px}
+}
+
+
+/* V60 cart controls */
+.cart-item{
+  align-items:center!important;
+}
+.cart-item-main{
+  display:grid;
+  gap:4px;
+}
+.cart-item-title{
+  color:#5f574d;
+}
+.cart-item-price{
+  font-weight:760;
+  color:#171717;
+}
+.cart-remove{
+  border:0;
+  cursor:pointer;
+  width:30px;
+  height:30px;
+  border-radius:999px;
+  background:rgba(23,23,23,.06);
+  color:#171717;
+  font-size:18px;
+  line-height:1;
+}
+.cart-remove:hover{
+  background:#171717;
+  color:#fff;
+}
+.cart-added-toast{
+  position:fixed;
+  right:24px;
+  bottom:100px;
+  z-index:120;
+  padding:14px 18px;
+  border-radius:999px;
+  background:#171717;
+  color:#fff;
+  font-weight:750;
+  box-shadow:0 18px 44px rgba(20,20,20,.22);
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(10px);
+  transition:opacity .18s ease, transform .18s ease;
+}
+.cart-added-toast.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+.product-actions .add{
+  background:#171717!important;
+}
+
+
+/* V61 fixed cart controls */
+.cart-item{
+  align-items:center!important;
+  display:flex!important;
+  justify-content:space-between!important;
+  gap:14px!important;
+}
+.cart-item-main{
+  display:grid;
+  gap:4px;
+}
+.cart-item-title{
+  color:#5f574d;
+}
+.cart-item-price{
+  font-weight:760;
+  color:#171717;
+}
+.cart-remove{
+  border:0;
+  cursor:pointer;
+  width:32px;
+  height:32px;
+  border-radius:999px;
+  background:rgba(23,23,23,.07);
+  color:#171717;
+  font-size:19px;
+  line-height:1;
+  flex:0 0 auto;
+}
+.cart-remove:hover{
+  background:#171717;
+  color:#fff;
+}
+.cart-added-toast{
+  position:fixed;
+  right:24px;
+  bottom:100px;
+  z-index:120;
+  padding:14px 18px;
+  border-radius:999px;
+  background:#171717;
+  color:#fff;
+  font-weight:750;
+  box-shadow:0 18px 44px rgba(20,20,20,.22);
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(10px);
+  transition:opacity .18s ease, transform .18s ease;
+}
+.cart-added-toast.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+</style></head><body data-page-key="refund-policy.html"><header class="header"><div class="container header-inner"><a class="brand" href="index.html"><img class="logo" src="logo.png" alt="WDESHSW"><span>WDESHSW</span></a><button class="menu" aria-label="Menu" data-i18n="menu">☰</button><nav class="nav"><a href="index.html" class="active"><span data-i18n="nav_home">Accueil</span></a><a href="catalogue.html" class=""><span data-i18n="nav_catalogue">Catalogue</span></a><a href="about.html" class=""><span data-i18n="nav_about">À propos</span></a><a href="shipping-returns.html" class=""><span data-i18n="nav_delivery">Livraison</span></a><a href="contact.html" class=""><span data-i18n="nav_contact">Contact</span></a><a href="faq.html" class=""><span>FAQ</span></a></nav><div class="lang-switch" aria-label="Language"><button class="lang-btn active" data-lang="fr">🇫🇷 FR</button><button class="lang-btn" data-lang="en">🇬🇧 EN</button><button class="lang-btn" data-lang="de">🇩🇪 DE</button></div><button class="cart-pill" data-cart-open><span data-i18n="cart">Demande</span> <span data-cart-count>0</span></button></div></header><main>
+<section class="page"><div class="container page-card">
+<h1>Politique de retour.</h1>
+<p>Cette page présente l’approche générale de WDESHSW concernant les retours et remboursements.</p>
+<div class="policy-grid">
+<div class="policy-card"><h2>Produits physiques</h2><p>Les conditions de retour peuvent dépendre du type de produit, de la destination, de l’état de livraison et des règles applicables.</p></div>
+<div class="policy-card"><h2>Produits numériques</h2><p>Les produits numériques peuvent être soumis à des conditions spécifiques après transmission des fichiers ou instructions d’accès.</p></div>
+<div class="policy-card"><h2>Article endommagé ou incorrect</h2><p>Le client doit contacter WDESHSW avec les informations utiles si un article reçu est endommagé ou ne correspond pas à la confirmation.</p></div>
+<div class="policy-card"><h2>Instructions</h2><p>Le client doit contacter WDESHSW avant tout retour afin de recevoir les instructions adaptées.</p></div>
+</div>
+<div class="business-band"><h2>Contact retours</h2><p>Pour toute question relative aux retours ou remboursements : contact@wdeshsw.shop.</p></div>
+</div></section></main><footer class="footer"><div class="container footer-inner"><div><strong>WDESHSW</strong><br>SIREN 921 331 161 · RCS Lyon · contact@wdeshsw.shop · +44 7988 510023</div><div class="footer-links"><a href="legal-notice.html" data-i18n="legal_notice">Mentions légales</a><a href="privacy-policy.html" data-i18n="privacy">Politique de confidentialité</a><a href="terms.html" data-i18n="terms">Conditions</a><a href="shipping-returns.html" data-i18n="shipping">Livraison & Retours</a><a href="cookie-policy.html" data-i18n="cookies">Politique cookies</a><a href="faq.html">FAQ</a><a href="terms-of-sale.html">Terms of Sale</a><a href="refund-policy.html">Refund Policy</a><a href="payment-information.html">Payment Information</a></div></div></footer><div class="modal"><div class="modal-box"><div class="modal-head"><h2 data-i18n="request_list">Liste de demande</h2><button class="close" data-close>×</button></div><div class="cart-items" data-cart-items></div><div class="total" data-cart-total>€0.00</div><form class="form" data-order-form><input class="input" required name="name" placeholder="Nom" data-i18n-placeholder="name"><input class="input" required type="email" name="email" placeholder="E-mail" data-i18n-placeholder="email"><textarea name="message" placeholder="Indiquez la quantité, le pays de livraison ou votre question" data-i18n-placeholder="message"></textarea><button class="btn primary" type="submit" data-i18n="send_request">Envoyer la demande</button><p class="success" data-success data-i18n="success">Votre demande de produit a été envoyée avec succès.</p></form></div></div><script>
+
+/* V58 footer extra link translations */
+const footerExtraTranslations = {
+  fr: {faq:'FAQ', sale:'Conditions de vente', refund:'Politique de retour', payment:'Informations de paiement'},
+  en: {faq:'FAQ', sale:'Terms of Sale', refund:'Refund Policy', payment:'Payment Information'},
+  de: {faq:'FAQ', sale:'Verkaufsbedingungen', refund:'Rückerstattungsrichtlinie', payment:'Zahlungsinformationen'}
+};
+function applyFooterExtras(lang){
+  const d = footerExtraTranslations[lang] || footerExtraTranslations.fr;
+  document.querySelectorAll('a[href$="faq.html"]').forEach(a => { if(a.closest('.footer-links')) a.textContent = d.faq; });
+  document.querySelectorAll('a[href$="terms-of-sale.html"]').forEach(a => a.textContent = d.sale);
+  document.querySelectorAll('a[href$="refund-policy.html"]').forEach(a => a.textContent = d.refund);
+  document.querySelectorAll('a[href$="payment-information.html"]').forEach(a => a.textContent = d.payment);
+}
+document.addEventListener('DOMContentLoaded', () => {
+  applyFooterExtras(localStorage.getItem('siteLanguage') || 'fr');
+  document.querySelectorAll('[data-lang]').forEach(btn => {
+    btn.addEventListener('click', () => setTimeout(() => applyFooterExtras(btn.getAttribute('data-lang')), 0));
+  });
+});
+
+
+/* V58 full page translations for legal/FAQ pages */
+const pageTranslations = {"faq.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>FAQ.</h1>\n<p>Réponses aux questions fréquentes concernant le catalogue WDESHSW, les demandes de produits, la livraison et la communication commerciale.</p>\n<div class=\"faq-list\">\n<details open><summary>Comment demander un produit ?</summary><p>Sélectionnez un produit, ajoutez-le à la liste de demande puis envoyez vos informations de contact. WDESHSW peut ensuite confirmer la disponibilité, la livraison et les conditions applicables.</p></details>\n<details><summary>Les prix affichés sont-ils définitifs ?</summary><p>Les prix sont des prix catalogue indicatifs pour les ensembles, packs ou produits numériques présentés. Les frais de livraison et conditions finales peuvent être confirmés après la demande.</p></details>\n<details><summary>Tous les produits sont-ils physiques ?</summary><p>La majorité des produits sont des ensembles ou packs physiques. Le Digital Study Bundle est indiqué comme produit numérique et ne nécessite pas de livraison physique.</p></details>\n<details><summary>Comment se déroule la livraison ?</summary><p>Les livraisons physiques peuvent être organisées via des services postaux ou de transport standards selon la destination, le type d’article et la disponibilité.</p></details>\n<details><summary>Comment contacter WDESHSW ?</summary><p>Les clients, fournisseurs et prestataires peuvent contacter WDESHSW à l’adresse contact@wdeshsw.shop.</p></details>\n</div>\n<div class=\"business-band\"><h2>Demandes commerciales</h2><p>Pour les fournisseurs, prestataires logistiques ou partenaires commerciaux : contact@wdeshsw.shop.</p></div>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>FAQ.</h1>\n<p>Answers to common questions about the WDESHSW catalogue, product requests, delivery and business communication.</p>\n<div class=\"faq-list\">\n<details open><summary>How can I request a product?</summary><p>Select a product, add it to the request list and submit your contact details. WDESHSW may then confirm availability, delivery details and applicable conditions.</p></details>\n<details><summary>Are the displayed prices final?</summary><p>Prices are indicative catalogue prices for the sets, packs or digital products shown. Delivery costs and final conditions may be confirmed after the request.</p></details>\n<details><summary>Are all products physical?</summary><p>Most products are physical sets or packs. The Digital Study Bundle is marked as a digital product and does not require physical delivery.</p></details>\n<details><summary>How does delivery work?</summary><p>Physical deliveries may be arranged through standard postal or courier services depending on destination, item type and availability.</p></details>\n<details><summary>How can I contact WDESHSW?</summary><p>Customers, suppliers and service providers may contact WDESHSW at contact@wdeshsw.shop.</p></details>\n</div>\n<div class=\"business-band\"><h2>Business enquiries</h2><p>For suppliers, logistics providers or commercial partners: contact@wdeshsw.shop.</p></div>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>FAQ.</h1>\n<p>Antworten auf häufige Fragen zum WDESHSW-Katalog, zu Produktanfragen, Lieferung und geschäftlicher Kommunikation.</p>\n<div class=\"faq-list\">\n<details open><summary>Wie kann ich ein Produkt anfragen?</summary><p>Wählen Sie ein Produkt aus, fügen Sie es der Anfrageliste hinzu und senden Sie Ihre Kontaktdaten. WDESHSW kann anschließend Verfügbarkeit, Lieferung und geltende Bedingungen bestätigen.</p></details>\n<details><summary>Sind die angezeigten Preise endgültig?</summary><p>Die Preise sind indikative Katalogpreise für die dargestellten Sets, Packs oder digitalen Produkte. Lieferkosten und endgültige Bedingungen können nach der Anfrage bestätigt werden.</p></details>\n<details><summary>Sind alle Produkte physisch?</summary><p>Die meisten Produkte sind physische Sets oder Packs. Das Digital Study Bundle ist als digitales Produkt gekennzeichnet und erfordert keine physische Lieferung.</p></details>\n<details><summary>Wie funktioniert die Lieferung?</summary><p>Physische Lieferungen können je nach Zielort, Artikeltyp und Verfügbarkeit über Standard-Post- oder Kurierdienste organisiert werden.</p></details>\n<details><summary>Wie kann ich WDESHSW kontaktieren?</summary><p>Kunden, Lieferanten und Dienstleister können WDESHSW unter contact@wdeshsw.shop kontaktieren.</p></details>\n</div>\n<div class=\"business-band\"><h2>Geschäftsanfragen</h2><p>Für Lieferanten, Logistikdienstleister oder Geschäftspartner: contact@wdeshsw.shop.</p></div>\n</div></section>"}, "terms-of-sale.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Conditions de vente.</h1>\n<p>Cette page explique la logique commerciale applicable aux demandes de produits, aux prix et à la confirmation des commandes.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Catalogue</h2><p>Le site présente des produits sous forme de catalogue. Une demande permet à WDESHSW de vérifier les informations nécessaires avant confirmation.</p></div>\n<div class=\"policy-card\"><h2>Confirmation</h2><p>WDESHSW peut confirmer la disponibilité, la destination, les frais applicables et les conditions finales avant validation.</p></div>\n<div class=\"policy-card\"><h2>Prix</h2><p>Les prix sont affichés en EUR à titre de prix catalogue indicatifs pour des ensembles, packs, kits, collections ou produits numériques complets.</p></div>\n<div class=\"policy-card\"><h2>Format produit</h2><p>Les produits peuvent être physiques ou numériques. Les produits numériques sont clairement identifiés et ne nécessitent pas de livraison physique.</p></div>\n</div>\n<div class=\"business-band\"><h2>Communication client</h2><p>Les clients doivent fournir des informations de contact et de livraison exactes afin de permettre un traitement correct de leur demande.</p></div>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Terms of Sale.</h1>\n<p>This page explains the commercial logic for product requests, prices and order confirmation.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Catalogue</h2><p>The website presents products in catalogue form. A request allows WDESHSW to check the necessary information before confirmation.</p></div>\n<div class=\"policy-card\"><h2>Confirmation</h2><p>WDESHSW may confirm availability, destination, applicable costs and final conditions before validation.</p></div>\n<div class=\"policy-card\"><h2>Prices</h2><p>Prices are displayed in EUR as indicative catalogue prices for complete sets, packs, kits, collections or digital products.</p></div>\n<div class=\"policy-card\"><h2>Product format</h2><p>Products may be physical or digital. Digital products are clearly identified and do not require physical delivery.</p></div>\n</div>\n<div class=\"business-band\"><h2>Customer communication</h2><p>Customers should provide accurate contact and delivery information so their request can be handled correctly.</p></div>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Verkaufsbedingungen.</h1>\n<p>Diese Seite erklärt die geschäftliche Logik für Produktanfragen, Preise und Auftragsbestätigung.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Katalog</h2><p>Die Website präsentiert Produkte in Katalogform. Eine Anfrage ermöglicht WDESHSW, die notwendigen Informationen vor der Bestätigung zu prüfen.</p></div>\n<div class=\"policy-card\"><h2>Bestätigung</h2><p>WDESHSW kann Verfügbarkeit, Zielort, anwendbare Kosten und endgültige Bedingungen vor der Validierung bestätigen.</p></div>\n<div class=\"policy-card\"><h2>Preise</h2><p>Preise werden in EUR als indikative Katalogpreise für vollständige Sets, Packs, Kits, Kollektionen oder digitale Produkte angezeigt.</p></div>\n<div class=\"policy-card\"><h2>Produktformat</h2><p>Produkte können physisch oder digital sein. Digitale Produkte sind klar gekennzeichnet und erfordern keine physische Lieferung.</p></div>\n</div>\n<div class=\"business-band\"><h2>Kundenkommunikation</h2><p>Kunden sollten korrekte Kontakt- und Lieferinformationen bereitstellen, damit ihre Anfrage korrekt bearbeitet werden kann.</p></div>\n</div></section>"}, "refund-policy.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Politique de retour.</h1>\n<p>Cette page présente l’approche générale de WDESHSW concernant les retours et remboursements.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Produits physiques</h2><p>Les conditions de retour peuvent dépendre du type de produit, de la destination, de l’état de livraison et des règles applicables.</p></div>\n<div class=\"policy-card\"><h2>Produits numériques</h2><p>Les produits numériques peuvent être soumis à des conditions spécifiques après transmission des fichiers ou instructions d’accès.</p></div>\n<div class=\"policy-card\"><h2>Article endommagé ou incorrect</h2><p>Le client doit contacter WDESHSW avec les informations utiles si un article reçu est endommagé ou ne correspond pas à la confirmation.</p></div>\n<div class=\"policy-card\"><h2>Instructions</h2><p>Le client doit contacter WDESHSW avant tout retour afin de recevoir les instructions adaptées.</p></div>\n</div>\n<div class=\"business-band\"><h2>Contact retours</h2><p>Pour toute question relative aux retours ou remboursements : contact@wdeshsw.shop.</p></div>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Refund Policy.</h1>\n<p>This page presents the general WDESHSW approach to returns and refunds.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Physical products</h2><p>Return conditions may depend on the product type, destination, delivery status and applicable rules.</p></div>\n<div class=\"policy-card\"><h2>Digital products</h2><p>Digital products may be subject to specific conditions after files or access instructions have been provided.</p></div>\n<div class=\"policy-card\"><h2>Damaged or incorrect item</h2><p>The customer should contact WDESHSW with useful information if an item received is damaged or does not match the confirmation.</p></div>\n<div class=\"policy-card\"><h2>Instructions</h2><p>The customer should contact WDESHSW before any return in order to receive appropriate instructions.</p></div>\n</div>\n<div class=\"business-band\"><h2>Returns contact</h2><p>For any question about returns or refunds: contact@wdeshsw.shop.</p></div>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Rückerstattungsrichtlinie.</h1>\n<p>Diese Seite beschreibt den allgemeinen Ansatz von WDESHSW zu Rückgaben und Rückerstattungen.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Physische Produkte</h2><p>Rückgabebedingungen können vom Produkttyp, Zielort, Lieferstatus und den anwendbaren Regeln abhängen.</p></div>\n<div class=\"policy-card\"><h2>Digitale Produkte</h2><p>Digitale Produkte können nach Bereitstellung von Dateien oder Zugangsinformationen besonderen Bedingungen unterliegen.</p></div>\n<div class=\"policy-card\"><h2>Beschädigter oder falscher Artikel</h2><p>Der Kunde sollte WDESHSW mit den relevanten Informationen kontaktieren, wenn ein erhaltener Artikel beschädigt ist oder nicht der Bestätigung entspricht.</p></div>\n<div class=\"policy-card\"><h2>Anweisungen</h2><p>Der Kunde sollte WDESHSW vor jeder Rückgabe kontaktieren, um passende Anweisungen zu erhalten.</p></div>\n</div>\n<div class=\"business-band\"><h2>Kontakt für Rückgaben</h2><p>Bei Fragen zu Rückgaben oder Rückerstattungen: contact@wdeshsw.shop.</p></div>\n</div></section>"}, "payment-information.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Informations de paiement.</h1>\n<p>Cette page explique comment les informations de paiement peuvent être communiquées après examen d’une demande de produit.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Paiement après confirmation</h2><p>Les instructions de paiement peuvent être communiquées après confirmation de la disponibilité, de la livraison et des conditions applicables.</p></div>\n<div class=\"policy-card\"><h2>Moyens disponibles</h2><p>Les moyens de paiement disponibles peuvent dépendre du type de produit, du pays de livraison et des modalités commerciales confirmées.</p></div>\n<div class=\"policy-card\"><h2>Communication claire</h2><p>WDESHSW vise à communiquer les informations nécessaires avant toute confirmation finale.</p></div>\n<div class=\"policy-card\"><h2>Support client</h2><p>Les clients peuvent contacter WDESHSW pour toute question relative au prix, à la livraison ou au format du produit.</p></div>\n</div>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Payment Information.</h1>\n<p>This page explains how payment information may be communicated after a product request has been reviewed.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Payment after confirmation</h2><p>Payment instructions may be communicated after availability, delivery and applicable conditions have been confirmed.</p></div>\n<div class=\"policy-card\"><h2>Available methods</h2><p>Available payment methods may depend on product type, delivery country and confirmed commercial conditions.</p></div>\n<div class=\"policy-card\"><h2>Clear communication</h2><p>WDESHSW aims to communicate the necessary information before any final confirmation.</p></div>\n<div class=\"policy-card\"><h2>Customer support</h2><p>Customers may contact WDESHSW with any question about price, delivery or product format.</p></div>\n</div>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Zahlungsinformationen.</h1>\n<p>Diese Seite erklärt, wie Zahlungsinformationen nach Prüfung einer Produktanfrage mitgeteilt werden können.</p>\n<div class=\"policy-grid\">\n<div class=\"policy-card\"><h2>Zahlung nach Bestätigung</h2><p>Zahlungsanweisungen können nach Bestätigung von Verfügbarkeit, Lieferung und geltenden Bedingungen mitgeteilt werden.</p></div>\n<div class=\"policy-card\"><h2>Verfügbare Methoden</h2><p>Verfügbare Zahlungsmethoden können vom Produkttyp, Lieferland und den bestätigten geschäftlichen Bedingungen abhängen.</p></div>\n<div class=\"policy-card\"><h2>Klare Kommunikation</h2><p>WDESHSW bemüht sich, die notwendigen Informationen vor jeder endgültigen Bestätigung mitzuteilen.</p></div>\n<div class=\"policy-card\"><h2>Kundensupport</h2><p>Kunden können WDESHSW bei Fragen zu Preis, Lieferung oder Produktformat kontaktieren.</p></div>\n</div>\n</div></section>"}, "shipping-returns.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Livraison & retours.</h1>\n<p>Cette page présente l’approche générale de WDESHSW concernant la livraison et les retours.</p>\n<h2>Zones de livraison</h2><p>Les livraisons peuvent être organisées via des services postaux ou de transport standards selon le type de produit, la destination et les conditions logistiques applicables.</p>\n<h2>Produits numériques</h2><p>Les produits numériques ne nécessitent pas de livraison physique. Les informations d’accès ou de fichiers peuvent être communiquées électroniquement après confirmation.</p>\n<h2>Frais et délais</h2><p>Les frais et délais de livraison peuvent être confirmés après une demande client. Ils peuvent varier selon la disponibilité fournisseur, la destination et les contraintes logistiques.</p>\n<h2>Retours</h2><p>Les conditions de retour sont communiquées selon le type de produit, les détails de la commande et les règles applicables. Le client doit contacter WDESHSW avant tout retour.</p>\n<div class=\"business-band\"><h2>Politiques liées</h2><p><a href=\"terms-of-sale.html\">Conditions de vente</a> · <a href=\"refund-policy.html\">Politique de retour</a> · <a href=\"payment-information.html\">Informations de paiement</a></p></div>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Shipping & Returns.</h1>\n<p>This page presents WDESHSW’s general approach to delivery and returns.</p>\n<h2>Delivery areas</h2><p>Deliveries may be organised through standard postal or courier services depending on product type, destination and applicable logistical conditions.</p>\n<h2>Digital products</h2><p>Digital products do not require physical delivery. Access information or files may be communicated electronically after confirmation.</p>\n<h2>Costs and timing</h2><p>Delivery costs and timing may be confirmed after a customer request. They may vary depending on supplier availability, destination and logistical constraints.</p>\n<h2>Returns</h2><p>Return conditions are communicated according to product type, order details and applicable rules. The customer should contact WDESHSW before any return.</p>\n<div class=\"business-band\"><h2>Related policies</h2><p><a href=\"terms-of-sale.html\">Terms of Sale</a> · <a href=\"refund-policy.html\">Refund Policy</a> · <a href=\"payment-information.html\">Payment Information</a></p></div>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Lieferung & Rückgabe.</h1>\n<p>Diese Seite beschreibt den allgemeinen Ansatz von WDESHSW zu Lieferung und Rückgaben.</p>\n<h2>Liefergebiete</h2><p>Lieferungen können je nach Produkttyp, Zielort und geltenden logistischen Bedingungen über Standard-Post- oder Kurierdienste organisiert werden.</p>\n<h2>Digitale Produkte</h2><p>Digitale Produkte erfordern keine physische Lieferung. Zugangsinformationen oder Dateien können nach Bestätigung elektronisch übermittelt werden.</p>\n<h2>Kosten und Lieferzeit</h2><p>Lieferkosten und Lieferzeiten können nach einer Kundenanfrage bestätigt werden. Sie können je nach Lieferantenverfügbarkeit, Zielort und logistischen Bedingungen variieren.</p>\n<h2>Rückgaben</h2><p>Rückgabebedingungen werden je nach Produkttyp, Bestelldetails und anwendbaren Regeln mitgeteilt. Der Kunde sollte WDESHSW vor jeder Rückgabe kontaktieren.</p>\n<div class=\"business-band\"><h2>Verwandte Richtlinien</h2><p><a href=\"terms-of-sale.html\">Verkaufsbedingungen</a> · <a href=\"refund-policy.html\">Rückerstattungsrichtlinie</a> · <a href=\"payment-information.html\">Zahlungsinformationen</a></p></div>\n</div></section>"}, "terms.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Conditions d’utilisation.</h1>\n<p>Ces conditions encadrent l’accès et l’utilisation du site WDESHSW.</p>\n<h2>Objet du site</h2><p>Le site présente WDESHSW, ses catégories de produits, ses informations commerciales et son catalogue. Il permet aux visiteurs de consulter les produits et d’envoyer des demandes de renseignements ou de commande.</p>\n<h2>Informations produits</h2><p>Les noms, descriptions, visuels et prix sont fournis à titre de présentation commerciale. WDESHSW s’efforce de maintenir des informations claires et à jour.</p>\n<h2>Utilisation du site</h2><p>L’utilisateur s’engage à utiliser le site de manière normale et à fournir des informations exactes lorsqu’il soumet un formulaire ou une demande.</p>\n<h2>Disponibilité</h2><p>WDESHSW peut mettre à jour, modifier ou améliorer le site à tout moment pour des raisons techniques, commerciales ou de sécurité.</p>\n<h2>Droit applicable</h2><p>Les présentes conditions sont régies par le droit français, sauf disposition impérative contraire.</p>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Terms of Use.</h1>\n<p>These terms govern access to and use of the WDESHSW website.</p>\n<h2>Website purpose</h2><p>The website presents WDESHSW, its product categories, commercial information and catalogue. It allows visitors to view products and send enquiries or order requests.</p>\n<h2>Product information</h2><p>Product names, descriptions, visuals and prices are provided for commercial presentation. WDESHSW aims to keep information clear and up to date.</p>\n<h2>Use of the website</h2><p>The user agrees to use the website normally and to provide accurate information when submitting a form or request.</p>\n<h2>Availability</h2><p>WDESHSW may update, modify or improve the website at any time for technical, commercial or security reasons.</p>\n<h2>Applicable law</h2><p>These terms are governed by French law, unless mandatory provisions provide otherwise.</p>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Nutzungsbedingungen.</h1>\n<p>Diese Bedingungen regeln den Zugang zur und die Nutzung der WDESHSW-Website.</p>\n<h2>Zweck der Website</h2><p>Die Website präsentiert WDESHSW, Produktkategorien, geschäftliche Informationen und den Katalog. Besucher können Produkte ansehen und Anfragen oder Bestellanfragen senden.</p>\n<h2>Produktinformationen</h2><p>Produktnamen, Beschreibungen, Bilder und Preise dienen der geschäftlichen Präsentation. WDESHSW bemüht sich, Informationen klar und aktuell zu halten.</p>\n<h2>Nutzung der Website</h2><p>Der Nutzer verpflichtet sich, die Website normal zu nutzen und bei Formularen oder Anfragen korrekte Informationen bereitzustellen.</p>\n<h2>Verfügbarkeit</h2><p>WDESHSW kann die Website jederzeit aus technischen, geschäftlichen oder Sicherheitsgründen aktualisieren, ändern oder verbessern.</p>\n<h2>Anwendbares Recht</h2><p>Diese Bedingungen unterliegen französischem Recht, sofern zwingende Vorschriften nichts anderes bestimmen.</p>\n</div></section>"}, "privacy-policy.html": {"fr": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Politique de confidentialité.</h1>\n<p>Cette politique explique comment WDESHSW collecte, utilise et protège les données personnelles transmises via le site, les formulaires de contact et les demandes de produits.</p>\n<div class=\"legal-fr-note\">WDESHSW utilise les données uniquement dans le cadre de son activité commerciale normale : répondre aux demandes, traiter les échanges clients, préparer les demandes de produits et assurer le suivi administratif nécessaire.</div>\n<h2>1. Responsable du traitement</h2><p>Le responsable du traitement est WDESHSW, EURL enregistrée en France sous le SIREN 921 331 161, RCS Lyon 921 331 161. Siège social : 21 Rue Commandant Fuzier, 69003 Lyon, France. Contact : contact@wdeshsw.shop.</p>\n<h2>2. Données collectées</h2><ul><li>nom, adresse e-mail et numéro de téléphone lorsque fournis ;</li><li>contenu des messages envoyés via le formulaire ou par e-mail ;</li><li>produits sélectionnés, quantité, pays de livraison, notes de livraison ou questions commerciales ;</li><li>informations professionnelles transmises par des fournisseurs, prestataires ou partenaires ;</li><li>données techniques strictement nécessaires au bon fonctionnement et à la sécurité du site.</li></ul>\n<h2>3. Finalités</h2><ul><li>répondre aux demandes clients, fournisseurs et partenaires ;</li><li>préparer et suivre les demandes de produits ;</li><li>confirmer la disponibilité, les informations de livraison et les conditions applicables ;</li><li>gérer la communication commerciale courante ;</li><li>respecter les obligations légales, comptables ou administratives applicables.</li></ul>\n<h2>4. Base légale</h2><p>Le traitement peut être fondé sur l’exécution de mesures précontractuelles à la demande de l’utilisateur, l’intérêt légitime de WDESHSW à gérer son activité commerciale, le respect d’une obligation légale ou le consentement lorsque celui-ci est requis.</p>\n<h2>5. Destinataires</h2><p>Les données peuvent être traitées par WDESHSW et, si nécessaire, par ses prestataires techniques, services d’e-mail, prestataires logistiques, conseillers professionnels, comptables ou autorités compétentes lorsque la loi l’exige. WDESHSW ne vend pas les données personnelles.</p>\n<h2>6. Durée de conservation</h2><p>Les données sont conservées uniquement pendant la durée nécessaire au traitement de la demande, au suivi commercial raisonnable ou au respect des obligations légales et comptables applicables.</p>\n<h2>7. Droits des utilisateurs</h2><p>Les utilisateurs peuvent demander l’accès, la rectification, l’effacement, la limitation ou l’opposition au traitement de leurs données, lorsque ces droits sont applicables. Les demandes peuvent être envoyées à contact@wdeshsw.shop.</p>\n<h2>8. Sécurité</h2><p>WDESHSW applique des mesures raisonnables afin de protéger les informations transmises contre l’accès non autorisé, la perte, l’utilisation abusive ou la divulgation non souhaitée.</p>\n<h2>9. Réclamation</h2><p>Les utilisateurs peuvent contacter WDESHSW pour toute question relative aux données personnelles. Ils peuvent également contacter l’autorité compétente, notamment la CNIL en France.</p>\n<p class=\"note\">Dernière mise à jour : juin 2026</p>\n</div></section>", "en": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Privacy Policy.</h1>\n<p>This policy explains how WDESHSW collects, uses and protects personal data submitted through the website, contact forms and product requests.</p>\n<div class=\"legal-fr-note\">WDESHSW uses data only as part of its normal commercial activity: responding to enquiries, handling customer communication, preparing product requests and maintaining necessary administrative follow-up.</div>\n<h2>1. Data controller</h2><p>The data controller is WDESHSW, EURL registered in France under SIREN 921 331 161, RCS Lyon 921 331 161. Registered office: 21 Rue Commandant Fuzier, 69003 Lyon, France. Contact: contact@wdeshsw.shop.</p>\n<h2>2. Data collected</h2><ul><li>name, email address and phone number when provided;</li><li>content of messages sent through the form or by email;</li><li>selected products, quantity, delivery country, delivery notes or commercial questions;</li><li>professional information provided by suppliers, providers or partners;</li><li>technical data strictly necessary for proper operation and website security.</li></ul>\n<h2>3. Purposes</h2><ul><li>responding to customer, supplier and partner enquiries;</li><li>preparing and following up product requests;</li><li>confirming availability, delivery information and applicable conditions;</li><li>managing routine commercial communication;</li><li>complying with applicable legal, accounting or administrative obligations.</li></ul>\n<h2>4. Legal basis</h2><p>Processing may be based on pre-contractual measures requested by the user, WDESHSW’s legitimate interest in managing its commercial activity, compliance with a legal obligation or consent where required.</p>\n<h2>5. Recipients</h2><p>Data may be processed by WDESHSW and, where necessary, by technical providers, email services, logistics providers, professional advisers, accountants or competent authorities where required by law. WDESHSW does not sell personal data.</p>\n<h2>6. Retention</h2><p>Data is kept only for the time necessary to handle the request, reasonable commercial follow-up or compliance with applicable legal and accounting obligations.</p>\n<h2>7. User rights</h2><p>Users may request access, rectification, deletion, restriction or objection to processing where these rights apply. Requests may be sent to contact@wdeshsw.shop.</p>\n<h2>8. Security</h2><p>WDESHSW applies reasonable measures to protect submitted information against unauthorised access, loss, misuse or unwanted disclosure.</p>\n<h2>9. Complaint</h2><p>Users may contact WDESHSW with any question about personal data. They may also contact the competent authority, including the CNIL in France.</p>\n<p class=\"note\">Last updated: June 2026</p>\n</div></section>", "de": "\n<section class=\"page\"><div class=\"container page-card\">\n<h1>Datenschutzerklärung.</h1>\n<p>Diese Richtlinie erklärt, wie WDESHSW personenbezogene Daten erhebt, verwendet und schützt, die über die Website, Kontaktformulare und Produktanfragen übermittelt werden.</p>\n<div class=\"legal-fr-note\">WDESHSW verwendet Daten nur im Rahmen der normalen Geschäftstätigkeit: zur Beantwortung von Anfragen, Bearbeitung der Kundenkommunikation, Vorbereitung von Produktanfragen und notwendiger administrativer Nachverfolgung.</div>\n<h2>1. Verantwortlicher</h2><p>Verantwortlicher ist WDESHSW, eine in Frankreich registrierte EURL unter SIREN 921 331 161, RCS Lyon 921 331 161. Sitz: 21 Rue Commandant Fuzier, 69003 Lyon, France. Kontakt: contact@wdeshsw.shop.</p>\n<h2>2. Erhobene Daten</h2><ul><li>Name, E-Mail-Adresse und Telefonnummer, sofern angegeben;</li><li>Inhalt von Nachrichten über das Formular oder per E-Mail;</li><li>ausgewählte Produkte, Menge, Lieferland, Lieferhinweise oder geschäftliche Fragen;</li><li>berufliche Informationen von Lieferanten, Dienstleistern oder Partnern;</li><li>technische Daten, die für den Betrieb und die Sicherheit der Website erforderlich sind.</li></ul>\n<h2>3. Zwecke</h2><ul><li>Beantwortung von Anfragen von Kunden, Lieferanten und Partnern;</li><li>Vorbereitung und Nachverfolgung von Produktanfragen;</li><li>Bestätigung von Verfügbarkeit, Lieferinformationen und geltenden Bedingungen;</li><li>Verwaltung der üblichen geschäftlichen Kommunikation;</li><li>Einhaltung gesetzlicher, buchhalterischer oder administrativer Pflichten.</li></ul>\n<h2>4. Rechtsgrundlage</h2><p>Die Verarbeitung kann auf vorvertraglichen Maßnahmen auf Anfrage des Nutzers, dem berechtigten Interesse von WDESHSW an der Verwaltung der Geschäftstätigkeit, einer gesetzlichen Verpflichtung oder einer Einwilligung beruhen, sofern diese erforderlich ist.</p>\n<h2>5. Empfänger</h2><p>Daten können von WDESHSW und, falls notwendig, von technischen Dienstleistern, E-Mail-Diensten, Logistikdienstleistern, Beratern, Buchhaltern oder zuständigen Behörden verarbeitet werden. WDESHSW verkauft keine personenbezogenen Daten.</p>\n<h2>6. Aufbewahrung</h2><p>Daten werden nur so lange aufbewahrt, wie es zur Bearbeitung der Anfrage, zur angemessenen geschäftlichen Nachverfolgung oder zur Einhaltung gesetzlicher und buchhalterischer Pflichten erforderlich ist.</p>\n<h2>7. Rechte der Nutzer</h2><p>Nutzer können Zugang, Berichtigung, Löschung, Einschränkung oder Widerspruch gegen die Verarbeitung verlangen, soweit diese Rechte gelten. Anfragen können an contact@wdeshsw.shop gesendet werden.</p>\n<h2>8. Sicherheit</h2><p>WDESHSW ergreift angemessene Maßnahmen, um übermittelte Informationen vor unbefugtem Zugriff, Verlust, Missbrauch oder unerwünschter Offenlegung zu schützen.</p>\n<h2>9. Beschwerde</h2><p>Nutzer können WDESHSW bei Fragen zu personenbezogenen Daten kontaktieren. Sie können auch die zuständige Behörde kontaktieren, einschließlich der CNIL in Frankreich.</p>\n<p class=\"note\">Zuletzt aktualisiert: Juni 2026</p>\n</div></section>"}, "legal-notice.html": {"fr": "\n<section class=\"page\"><div class=\"container\">\n<div class=\"legal-hero\"><span class=\"eyebrow-small\">Informations légales</span><h1>Mentions légales.</h1><p>Cette page présente les informations légales relatives à l’éditeur du site WDESHSW.</p></div>\n<div class=\"page-card\">\n<h2>Éditeur du site</h2>\n<div class=\"legal-details-grid\">\n<div class=\"legal-detail-card\"><span>Dénomination</span><strong>WDESHSW</strong></div>\n<div class=\"legal-detail-card\"><span>Forme juridique</span><strong>EURL — Entreprise unipersonnelle à responsabilité limitée</strong></div>\n<div class=\"legal-detail-card\"><span>SIREN</span><strong>921 331 161</strong></div>\n<div class=\"legal-detail-card\"><span>SIRET</span><strong>921 331 161 00023</strong></div>\n<div class=\"legal-detail-card\"><span>RCS</span><strong>921 331 161 R.C.S. Lyon</strong></div>\n<div class=\"legal-detail-card\"><span>Code APE / NAF</span><strong>47.91A</strong></div>\n<div class=\"legal-detail-card full\"><span>Siège social</span><strong>21 Rue Commandant Fuzier, 69003 Lyon, France</strong></div>\n<div class=\"legal-detail-card full\"><span>Activité principale</span><strong>Vente à distance sur catalogue général</strong></div>\n</div>\n<div class=\"legal-section\"><h2>Contact</h2><p>Pour toute demande commerciale, juridique ou relative au site, WDESHSW peut être contactée aux coordonnées suivantes.</p><div class=\"legal-contact-row\"><a href=\"mailto:contact@wdeshsw.shop\">contact@wdeshsw.shop</a><a href=\"tel:+447988510023\">+44 7988 510023</a></div></div>\n<div class=\"legal-section\"><h2>Directeur de publication</h2><p>Le directeur de publication est le représentant légal de WDESHSW.</p></div>\n<div class=\"legal-section\"><h2>Hébergement</h2><p>Le site est hébergé par le prestataire technique utilisé pour la publication du domaine et du site internet.</p></div>\n<div class=\"legal-section\"><h2>Propriété intellectuelle</h2><p>La structure du site, le logo, les textes, les éléments visuels et la présentation des produits sont destinés à la présentation de WDESHSW. Toute reproduction, extraction ou réutilisation sans autorisation préalable est interdite.</p></div>\n</div></div></section>", "en": "\n<section class=\"page\"><div class=\"container\">\n<div class=\"legal-hero\"><span class=\"eyebrow-small\">Legal information</span><h1>Legal Notice.</h1><p>This page provides the legal information about the publisher of the WDESHSW website.</p></div>\n<div class=\"page-card\">\n<h2>Website publisher</h2>\n<div class=\"legal-details-grid\">\n<div class=\"legal-detail-card\"><span>Company name</span><strong>WDESHSW</strong></div>\n<div class=\"legal-detail-card\"><span>Legal form</span><strong>EURL — Single-member limited liability company</strong></div>\n<div class=\"legal-detail-card\"><span>SIREN</span><strong>921 331 161</strong></div>\n<div class=\"legal-detail-card\"><span>SIRET</span><strong>921 331 161 00023</strong></div>\n<div class=\"legal-detail-card\"><span>RCS</span><strong>921 331 161 R.C.S. Lyon</strong></div>\n<div class=\"legal-detail-card\"><span>APE / NAF code</span><strong>47.91A</strong></div>\n<div class=\"legal-detail-card full\"><span>Registered office</span><strong>21 Rue Commandant Fuzier, 69003 Lyon, France</strong></div>\n<div class=\"legal-detail-card full\"><span>Main activity</span><strong>Distance selling through a general catalogue</strong></div>\n</div>\n<div class=\"legal-section\"><h2>Contact</h2><p>For any commercial, legal or website-related request, WDESHSW may be contacted using the details below.</p><div class=\"legal-contact-row\"><a href=\"mailto:contact@wdeshsw.shop\">contact@wdeshsw.shop</a><a href=\"tel:+447988510023\">+44 7988 510023</a></div></div>\n<div class=\"legal-section\"><h2>Publication director</h2><p>The publication director is the legal representative of WDESHSW.</p></div>\n<div class=\"legal-section\"><h2>Hosting</h2><p>The website is hosted by the technical provider used for domain and website publication.</p></div>\n<div class=\"legal-section\"><h2>Intellectual property</h2><p>The website structure, logo, texts, visual elements and product presentation are intended for the presentation of WDESHSW. Any reproduction, extraction or reuse without prior authorisation is prohibited.</p></div>\n</div></div></section>", "de": "\n<section class=\"page\"><div class=\"container\">\n<div class=\"legal-hero\"><span class=\"eyebrow-small\">Rechtliche Informationen</span><h1>Impressum.</h1><p>Diese Seite enthält die rechtlichen Informationen zum Herausgeber der WDESHSW-Website.</p></div>\n<div class=\"page-card\">\n<h2>Website-Herausgeber</h2>\n<div class=\"legal-details-grid\">\n<div class=\"legal-detail-card\"><span>Firmenname</span><strong>WDESHSW</strong></div>\n<div class=\"legal-detail-card\"><span>Rechtsform</span><strong>EURL — Ein-Personen-Gesellschaft mit beschränkter Haftung</strong></div>\n<div class=\"legal-detail-card\"><span>SIREN</span><strong>921 331 161</strong></div>\n<div class=\"legal-detail-card\"><span>SIRET</span><strong>921 331 161 00023</strong></div>\n<div class=\"legal-detail-card\"><span>RCS</span><strong>921 331 161 R.C.S. Lyon</strong></div>\n<div class=\"legal-detail-card\"><span>APE / NAF-Code</span><strong>47.91A</strong></div>\n<div class=\"legal-detail-card full\"><span>Sitz</span><strong>21 Rue Commandant Fuzier, 69003 Lyon, France</strong></div>\n<div class=\"legal-detail-card full\"><span>Haupttätigkeit</span><strong>Versandhandel über einen allgemeinen Katalog</strong></div>\n</div>\n<div class=\"legal-section\"><h2>Kontakt</h2><p>Für geschäftliche, rechtliche oder websitebezogene Anfragen kann WDESHSW über die folgenden Angaben kontaktiert werden.</p><div class=\"legal-contact-row\"><a href=\"mailto:contact@wdeshsw.shop\">contact@wdeshsw.shop</a><a href=\"tel:+447988510023\">+44 7988 510023</a></div></div>\n<div class=\"legal-section\"><h2>Veröffentlichungsverantwortlicher</h2><p>Der Veröffentlichungsverantwortliche ist der gesetzliche Vertreter von WDESHSW.</p></div>\n<div class=\"legal-section\"><h2>Hosting</h2><p>Die Website wird durch den technischen Anbieter gehostet, der für Domain- und Website-Veröffentlichung verwendet wird.</p></div>\n<div class=\"legal-section\"><h2>Geistiges Eigentum</h2><p>Struktur, Logo, Texte, visuelle Elemente und Produktpräsentation der Website dienen der Präsentation von WDESHSW. Jede Reproduktion, Extraktion oder Wiederverwendung ohne vorherige Genehmigung ist untersagt.</p></div>\n</div></div></section>"}};
+function applyPageTranslation(lang){
+  const key = document.body.getAttribute('data-page-key');
+  if(!key || !pageTranslations[key]) return;
+  const main = document.querySelector('main');
+  const content = pageTranslations[key][lang] || pageTranslations[key].fr;
+  if(main && content) main.innerHTML = content;
+}
+document.addEventListener('DOMContentLoaded', () => {
+  applyPageTranslation(localStorage.getItem('siteLanguage') || 'fr');
+  document.querySelectorAll('[data-lang]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const lang = btn.getAttribute('data-lang');
+      setTimeout(() => applyPageTranslation(lang), 0);
+    });
+  });
+});
+
+
+/* V56 support chat logic */
+function initSupportChat(){
+  const chat = document.querySelector('[data-support-chat]');
+  if(!chat) return;
+
+  const toggle = chat.querySelector('[data-chat-toggle]');
+  const close = chat.querySelector('[data-chat-close]');
+  const form = chat.querySelector('[data-chat-form]');
+  const input = chat.querySelector('[data-chat-input]');
+  const body = chat.querySelector('[data-chat-body]');
+
+  const openChat = () => {
+    chat.classList.add('open');
+    setTimeout(() => input && input.focus(), 120);
+  };
+
+  const closeChat = () => chat.classList.remove('open');
+
+  toggle.addEventListener('click', () => {
+    chat.classList.contains('open') ? closeChat() : openChat();
+  });
+  close.addEventListener('click', closeChat);
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const value = input.value.trim();
+    if(!value) return;
+
+    const userMessage = document.createElement('div');
+    userMessage.className = 'chat-message user';
+    userMessage.textContent = value;
+    body.appendChild(userMessage);
+
+    input.value = '';
+
+    setTimeout(() => {
+      const botMessage = document.createElement('div');
+      botMessage.className = 'chat-message bot';
+      botMessage.textContent = 'Please wait, support will contact you shortly.';
+      body.appendChild(botMessage);
+      body.scrollTop = body.scrollHeight;
+    }, 450);
+
+    body.scrollTop = body.scrollHeight;
+  });
+}
+document.addEventListener('DOMContentLoaded', initSupportChat);
+
+
+/* V52 refined service section language */
+document.addEventListener('DOMContentLoaded', () => {
+  const applyServiceText = () => {
+    const lang = localStorage.getItem('siteLanguage') || document.documentElement.lang || 'fr';
+    const dict = {
+      fr: {
+        service_title:'Une expérience catalogue simple.',
+        service_lead:'Les clients peuvent consulter les ensembles, comprendre ce que chaque pack contient et envoyer une demande claire avant toute confirmation de commande.',
+        service_step_1:'Découvrir la sélection',
+        service_step_1_text:'Les produits sont présentés avec prix, format et éléments inclus.',
+        service_step_2:'Envoyer une demande',
+        service_step_2_text:'La liste de demande aide les clients à poser une question sur les ensembles qui les intéressent.',
+        service_step_3:'Confirmer les détails',
+        service_step_3_text:'La disponibilité, la livraison et les conditions finales peuvent être confirmées par WDESHSW avant traitement.'
+      },
+      en: {
+        service_title:'A simple catalogue experience.',
+        service_lead:'Customers can review product sets, understand what each pack includes and send a clear request before any order is confirmed.',
+        service_step_1:'Explore the selection',
+        service_step_1_text:'Products are presented with prices, format labels and included items.',
+        service_step_2:'Send a product request',
+        service_step_2_text:'The request list helps customers ask about the exact sets they are interested in.',
+        service_step_3:'Confirm details',
+        service_step_3_text:'Availability, delivery and final conditions can be confirmed by WDESHSW before processing.'
+      },
+      de: {
+        service_title:'Ein einfaches Katalogerlebnis.',
+        service_lead:'Kunden können Produktsets ansehen, den Inhalt jedes Packs verstehen und vor einer Bestätigung eine klare Anfrage senden.',
+        service_step_1:'Auswahl entdecken',
+        service_step_1_text:'Produkte werden mit Preisen, Formatangaben und enthaltenen Artikeln dargestellt.',
+        service_step_2:'Produktanfrage senden',
+        service_step_2_text:'Die Anfrageliste hilft Kunden, gezielt nach den gewünschten Sets zu fragen.',
+        service_step_3:'Details bestätigen',
+        service_step_3_text:'Verfügbarkeit, Lieferung und endgültige Bedingungen können vor der Bearbeitung durch WDESHSW bestätigt werden.'
+      }
+    }[lang] || {};
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if(dict[key]) el.textContent = dict[key];
+    });
+  };
+  applyServiceText();
+  document.querySelectorAll('[data-lang]').forEach(btn => btn.addEventListener('click', () => setTimeout(applyServiceText, 0)));
+});
+
+
+/* V51 contact form success message */
+function initSuccessForms(){
+  document.querySelectorAll('form[data-order-form]').forEach(form => {
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+
+      const success = form.querySelector('[data-success]') || form.parentElement.querySelector('[data-success]');
+      if(success){
+        const lang = localStorage.getItem('siteLanguage') || document.documentElement.lang || 'fr';
+        if(lang === 'en') success.textContent = 'Your message has been sent successfully.';
+        else if(lang === 'de') success.textContent = 'Ihre Nachricht wurde erfolgreich gesendet.';
+        else success.textContent = 'Votre message a été envoyé avec succès.';
+
+        success.classList.add('visible');
+        success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      form.classList.add('submitted');
+      form.reset();
+    });
+  });
+}
+document.addEventListener('DOMContentLoaded', initSuccessForms);
+
+
+/* V48 hero note language text */
+document.addEventListener('DOMContentLoaded', () => {
+  const note = document.querySelector('.hero-note');
+  const applyHeroNote = () => {
+    if(!note) return;
+    const lang = localStorage.getItem('siteLanguage') || document.documentElement.lang || 'fr';
+    if(lang === 'en') note.textContent = 'General catalogue · Home items · Everyday accessories · Customer requests';
+    else if(lang === 'de') note.textContent = 'Allgemeiner Katalog · Wohnartikel · Alltagszubehör · Kundenanfragen';
+    else note.textContent = 'Catalogue général · Articles maison · Accessoires du quotidien · Demandes clients';
+  };
+  applyHeroNote();
+  document.querySelectorAll('[data-lang]').forEach(btn => btn.addEventListener('click', () => setTimeout(applyHeroNote, 0)));
+});
+
+
+/* V47 multilingual switcher */
+const translations = {"fr": {"nav_home": "Accueil", "nav_catalogue": "Catalogue", "nav_about": "À propos", "nav_delivery": "Livraison", "nav_contact": "Contact", "cart": "Demande", "menu": "Menu", "home_kicker": "Société de catalogue enregistrée en France", "home_title": "Des articles sélectionnés pour un quotidien plus simple.", "home_lead": "WDESHSW présente un catalogue général de produits pratiques pour la maison, les médias et les accessoires du quotidien, avec des informations claires, des prix visibles et une communication client simple.", "home_view": "Voir le catalogue", "home_about": "Découvrir WDESHSW", "home_stats_1": "catégories principales", "home_stats_2": "zone commerciale", "home_stats_3": "prix transparents", "home_stats_4": "activité enregistrée", "home_catalogue_title": "Catalogue de produits.", "home_catalogue_lead": "Les produits sont organisés autour d’un usage quotidien pratique, d’une présentation simple et de processus de livraison standards.", "home_process_title": "Comment utiliser le site.", "home_process_lead": "Le site fonctionne comme un catalogue clair et un canal de demande pour les informations produits, les demandes d’achat et la communication client.", "browse": "1. Parcourir", "request": "2. Demander", "confirm": "3. Confirmer", "browse_text": "Les clients consultent les catégories, noms de produits, descriptions et prix indicatifs.", "request_text": "Les produits peuvent être ajoutés à une liste de demande puis envoyés avec les coordonnées du client.", "confirm_text": "WDESHSW peut contacter le client pour confirmer la disponibilité, la livraison et les conditions applicables.", "catalogue_title": "Catalogue.", "catalogue_lead": "Consultez la sélection actuelle. Les prix sont affichés en EUR et peuvent être mis à jour selon les conditions fournisseurs, la destination et la disponibilité.", "what_sold_title": "Que vend cette page ?", "what_sold_text": "Chaque carte représente un ensemble, un pack ou une collection de produits. Le prix visible concerne l’ensemble complet indiqué dans le titre. Les éléments listés expliquent ce que le client demande avant d’envoyer une demande.", "format_note": "Note sur le format des produits :", "format_text": "La plupart des articles sont des ensembles ou packs physiques. Le Digital Study Bundle est clairement indiqué comme produit numérique et ne nécessite pas de livraison physique.", "all": "Tous", "media": "Livres & Médias", "home_living": "Maison & Intérieur", "accessories": "Accessoires", "request_item": "Ajouter à la demande", "receives": "Ce que reçoit le client", "catalogue_price": "Prix catalogue", "digital_product": "Produit numérique", "physical_set": "Ensemble physique", "physical_pack": "Pack physique", "physical_kit": "Kit physique", "physical_collection": "Collection physique", "request_list": "Liste de demande", "empty": "Votre liste de demande est vide.", "send_request": "Envoyer la demande", "name": "Nom", "email": "E-mail", "message": "Indiquez la quantité, le pays de livraison ou votre question", "success": "Votre demande de produit a été envoyée avec succès.", "about_title": "À propos de WDESHSW.", "about_text": "WDESHSW est une EURL enregistrée en France, exerçant une activité de vente à distance sur catalogue général. L’entreprise présente des catégories de produits pratiques et accompagne la communication client, la coordination fournisseurs et les processus de commande standards.", "business_activity": "Activité commerciale", "operational_approach": "Approche opérationnelle", "commercial_scope": "Périmètre commercial", "contact_title": "Contact.", "contact_text": "Pour le service client, les demandes fournisseurs, les demandes de produits ou toute communication commerciale, contactez WDESHSW avec les coordonnées ci-dessous.", "send_message": "Envoyer un message", "send_message_text": "Utilisez le formulaire pour les questions catalogue, la communication fournisseur, les questions de livraison ou les demandes commerciales.", "your_message": "Votre message", "message_success": "Votre message a été envoyé avec succès.", "privacy_title": "Politique de confidentialité.", "legal_notice": "Mentions légales", "privacy": "Politique de confidentialité", "terms": "Conditions", "shipping": "Livraison & Retours", "cookies": "Politique cookies", "story_title": "Créer du confort pour le quotidien.", "story_p1": "Chez WDESHSW, nous pensons qu’un produit bien choisi peut transformer la sensation d’un espace.", "story_p2": "Notre catalogue est construit autour d’essentiels pratiques, apaisants et soigneusement présentés pour la maison, le bureau et les déplacements du quotidien. Chaque catégorie est sélectionnée avec une attention portée à la simplicité d’usage, au design épuré et aux petits détails qui rendent la vie quotidienne plus organisée et plus confortable.", "story_p3": "Nous développons WDESHSW pas à pas, avec l’intention d’élargir notre assortiment et d’ajouter des produits que les clients souhaitent réellement voir dans leur maison, sur leur table et dans leur espace de travail.", "story_p4": "Notre direction est simple : une présentation raffinée, des produits utiles et un catalogue qui évolue avec les besoins de la vie moderne.", "story_signature": "Nous créons votre confort."}, "en": {"nav_home": "Home", "nav_catalogue": "Catalogue", "nav_about": "About", "nav_delivery": "Delivery", "nav_contact": "Contact", "cart": "Request", "menu": "Menu", "home_kicker": "France-registered catalogue company", "home_title": "Selected goods for simple everyday living.", "home_lead": "WDESHSW presents a general catalogue of practical products for home, media and everyday accessory needs, with clear product information, visible pricing and straightforward customer communication.", "home_view": "View catalogue", "home_about": "Learn about WDESHSW", "home_stats_1": "main catalogue categories", "home_stats_2": "commercial scope", "home_stats_3": "transparent pricing", "home_stats_4": "registered activity", "home_catalogue_title": "Product catalogue.", "home_catalogue_lead": "Products are organised around practical daily use, simple presentation and standard delivery workflows.", "home_process_title": "How customers use the site.", "home_process_lead": "The website is designed as a clean catalogue and enquiry channel for product information, order requests and customer communication.", "browse": "1. Browse", "request": "2. Request", "confirm": "3. Confirm", "browse_text": "Customers review available categories, product names, descriptions and indicative prices.", "request_text": "Products can be added to a request basket and submitted with contact information.", "confirm_text": "WDESHSW may contact the customer to confirm availability, delivery details and applicable conditions.", "catalogue_title": "Catalogue.", "catalogue_lead": "Browse the current product selection. Prices are displayed in EUR and may be updated according to supplier conditions, destination and availability.", "what_sold_title": "What is sold on this page?", "what_sold_text": "Each card represents a prepared product set or pack. The visible price is for the complete set shown in the product title. The chips inside each card explain what type of items are included, so customers understand what they are requesting before sending an enquiry.", "format_note": "Product format note:", "format_text": "Most items are physical sets or packs. The Digital Study Bundle is clearly marked as a digital product and does not require physical delivery.", "all": "All", "media": "Books & Media", "home_living": "Home & Living", "accessories": "Accessories", "request_item": "Add to request", "receives": "What the customer receives", "catalogue_price": "Catalogue price", "digital_product": "Digital product", "physical_set": "Physical set", "physical_pack": "Physical pack", "physical_kit": "Physical kit", "physical_collection": "Physical collection", "request_list": "Request list", "empty": "Your request list is empty.", "send_request": "Send product request", "name": "Name", "email": "Email", "message": "Tell us the quantity, destination country or any question", "success": "Your product request has been sent successfully.", "about_title": "About WDESHSW.", "about_text": "WDESHSW is a France-registered EURL operating in distance selling through a general catalogue. The company presents practical consumer product categories and supports customer communication, supplier coordination and standard order workflows.", "business_activity": "Business activity", "operational_approach": "Operational approach", "commercial_scope": "Commercial scope", "contact_title": "Contact.", "contact_text": "For customer service, supplier enquiries, order requests or general commercial communication, contact WDESHSW using the details below.", "send_message": "Send a message", "send_message_text": "Use the form for catalogue questions, supplier communication, delivery questions or business enquiries.", "your_message": "Your message", "message_success": "Your message has been sent successfully.", "privacy_title": "Privacy Policy.", "legal_notice": "Legal Notice", "privacy": "Privacy Policy", "terms": "Terms", "shipping": "Shipping & Returns", "cookies": "Cookie Policy", "story_title": "Creating comfort for everyday living.", "story_p1": "At WDESHSW, we believe that a well-chosen product can change the feeling of a space.", "story_p2": "Our catalogue is built around practical, calm and carefully presented essentials for the home, the desk and everyday movement. Each category is selected with a focus on simple use, clean design and the small details that make daily life feel more organised and comfortable.", "story_p3": "We are developing WDESHSW step by step, with the intention to expand our assortment and introduce products that people truly want to see in their homes, on their tables and in their workspaces.", "story_p4": "Our direction is simple: refined presentation, useful products and a catalogue that grows with the needs of modern everyday life.", "story_signature": "Nous créons votre confort."}, "de": {"nav_home": "Startseite", "nav_catalogue": "Katalog", "nav_about": "Über uns", "nav_delivery": "Lieferung", "nav_contact": "Kontakt", "cart": "Anfrage", "menu": "Menü", "home_kicker": "In Frankreich registriertes Katalogunternehmen", "home_title": "Ausgewählte Artikel für einen einfacheren Alltag.", "home_lead": "WDESHSW präsentiert einen allgemeinen Katalog praktischer Produkte für Zuhause, Medien und Alltagszubehör – mit klaren Produktinformationen, sichtbaren Preisen und einfacher Kundenkommunikation.", "home_view": "Katalog ansehen", "home_about": "WDESHSW kennenlernen", "home_stats_1": "Hauptkategorien", "home_stats_2": "Geschäftsbereich", "home_stats_3": "transparente Preise", "home_stats_4": "registrierte Tätigkeit", "home_catalogue_title": "Produktkatalog.", "home_catalogue_lead": "Produkte sind nach praktischem Alltagsgebrauch, einfacher Präsentation und Standard-Lieferabläufen organisiert.", "home_process_title": "So nutzen Kunden die Website.", "home_process_lead": "Die Website dient als klarer Katalog und Anfragekanal für Produktinformationen, Bestellanfragen und Kundenkommunikation.", "browse": "1. Durchsuchen", "request": "2. Anfragen", "confirm": "3. Bestätigen", "browse_text": "Kunden sehen Kategorien, Produktnamen, Beschreibungen und indikative Preise.", "request_text": "Produkte können einer Anfrageliste hinzugefügt und mit Kontaktdaten gesendet werden.", "confirm_text": "WDESHSW kann den Kunden kontaktieren, um Verfügbarkeit, Lieferung und Bedingungen zu bestätigen.", "catalogue_title": "Katalog.", "catalogue_lead": "Durchsuchen Sie die aktuelle Produktauswahl. Preise werden in EUR angezeigt und können je nach Lieferantenbedingungen, Zielort und Verfügbarkeit aktualisiert werden.", "what_sold_title": "Was wird auf dieser Seite verkauft?", "what_sold_text": "Jede Karte steht für ein vorbereitetes Produktset, Pack oder eine Kollektion. Der sichtbare Preis gilt für das vollständige Set im Produkttitel. Die Angaben in der Karte erklären, was der Kunde anfragt.", "format_note": "Hinweis zum Produktformat:", "format_text": "Die meisten Artikel sind physische Sets oder Packs. Das Digital Study Bundle ist eindeutig als digitales Produkt gekennzeichnet und benötigt keine physische Lieferung.", "all": "Alle", "media": "Bücher & Medien", "home_living": "Wohnen", "accessories": "Zubehör", "request_item": "Zur Anfrage hinzufügen", "receives": "Was der Kunde erhält", "catalogue_price": "Katalogpreis", "digital_product": "Digitales Produkt", "physical_set": "Physisches Set", "physical_pack": "Physisches Pack", "physical_kit": "Physisches Kit", "physical_collection": "Physische Kollektion", "request_list": "Anfrageliste", "empty": "Ihre Anfrageliste ist leer.", "send_request": "Produktanfrage senden", "name": "Name", "email": "E-Mail", "message": "Menge, Lieferland oder Frage angeben", "success": "Ihre Produktanfrage wurde erfolgreich gesendet.", "about_title": "Über WDESHSW.", "about_text": "WDESHSW ist eine in Frankreich registrierte EURL im Versandhandel über einen allgemeinen Katalog. Das Unternehmen präsentiert praktische Produktkategorien und unterstützt Kundenkommunikation, Lieferantenkoordination und Standard-Bestellabläufe.", "business_activity": "Geschäftstätigkeit", "operational_approach": "Operativer Ansatz", "commercial_scope": "Geschäftlicher Umfang", "contact_title": "Kontakt.", "contact_text": "Für Kundenservice, Lieferantenanfragen, Produktanfragen oder allgemeine geschäftliche Kommunikation kontaktieren Sie WDESHSW über die untenstehenden Angaben.", "send_message": "Nachricht senden", "send_message_text": "Nutzen Sie das Formular für Katalogfragen, Lieferantenkommunikation, Lieferfragen oder Geschäftsanfragen.", "your_message": "Ihre Nachricht", "message_success": "Ihre Nachricht wurde erfolgreich gesendet.", "privacy_title": "Datenschutzerklärung.", "legal_notice": "Impressum", "privacy": "Datenschutz", "terms": "Bedingungen", "shipping": "Lieferung & Rückgabe", "cookies": "Cookie-Richtlinie", "story_title": "Komfort für den Alltag schaffen.", "story_p1": "Bei WDESHSW glauben wir, dass ein gut ausgewähltes Produkt das Gefühl eines Raumes verändern kann.", "story_p2": "Unser Katalog ist rund um praktische, ruhige und sorgfältig präsentierte Essentials für Zuhause, den Schreibtisch und den Alltag unterwegs aufgebaut. Jede Kategorie wird mit Blick auf einfache Nutzung, klares Design und die kleinen Details ausgewählt, die den Alltag organisierter und komfortabler machen.", "story_p3": "Wir entwickeln WDESHSW Schritt für Schritt weiter, mit dem Ziel, unser Sortiment auszubauen und Produkte hinzuzufügen, die Menschen wirklich in ihrem Zuhause, auf ihrem Tisch und in ihrem Arbeitsbereich sehen möchten.", "story_p4": "Unsere Richtung ist einfach: eine raffinierte Präsentation, nützliche Produkte und ein Katalog, der mit den Anforderungen des modernen Alltags wächst.", "story_signature": "Nous créons votre confort."}};
+function setLanguage(lang){
+  const dictionary = translations[lang] || translations.fr;
+  document.documentElement.lang = lang;
+  localStorage.setItem('siteLanguage', lang);
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if(dictionary[key]) el.textContent = dictionary[key];
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    if(dictionary[key]) el.setAttribute('placeholder', dictionary[key]);
+  });
+  document.querySelectorAll('[data-lang]').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+  });
+}
+document.addEventListener('DOMContentLoaded', () => {
+  setLanguage(localStorage.getItem('siteLanguage') || 'fr');
+  document.querySelectorAll('[data-lang]').forEach(btn => {
+    btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
+  });
+});
+
+
+/* V45 catalogue filter fix */
+function initCatalogueFilters(){
+  const filterButtons = document.querySelectorAll('[data-filter]');
+  const productCards = document.querySelectorAll('[data-cat]');
+  if(!filterButtons.length || !productCards.length) return;
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const selected = button.getAttribute('data-filter');
+
+      filterButtons.forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+
+      productCards.forEach(card => {
+        const category = card.getAttribute('data-cat');
+        const shouldShow = selected === 'all' || category === selected;
+
+        card.hidden = !shouldShow;
+        card.style.display = shouldShow ? '' : 'none';
+      });
+    });
+  });
+}
+document.addEventListener('DOMContentLoaded', initCatalogueFilters);
+
+const products = [{"id": "book-01", "cat": "media", "name": "Desk Reading Set", "price": "32.90", "image": "product-desk-reading-set.webp", "desc": "Physical desk and reading set for planning, notes and daily organisation."}, {"id": "book-02", "cat": "media", "name": "Digital Study Bundle", "price": "19.90", "image": "product-digital-study-bundle.webp", "desc": "Digital study files for notes, planning and personal organisation."}, {"id": "book-03", "cat": "media", "name": "Creative Notes Pack", "price": "21.90", "image": "product-creative-notes-pack.webp", "desc": "Physical stationery-inspired notes pack for writing and creative desk use."}, {"id": "home-01", "cat": "home", "name": "Soft Living Set", "price": "49.90", "image": "product-soft-living-set.webp", "desc": "Physical home comfort set for neutral interior styling and daily use."}, {"id": "home-02", "cat": "home", "name": "Calm Table Collection", "price": "44.90", "image": "product-calm-table-collection.webp", "desc": "Physical table collection for clean dining and coffee table styling."}, {"id": "home-03", "cat": "home", "name": "Everyday Comfort Pack", "price": "39.90", "image": "product-everyday-comfort-pack.webp", "desc": "Physical household essentials for routine cleaning, storage and comfort."}, {"id": "acc-01", "cat": "accessories", "name": "Daily Accessory Set", "price": "34.90", "image": "product-daily-accessory-set.webp", "desc": "Physical compact accessory set for small personal items used every day."}, {"id": "acc-02", "cat": "accessories", "name": "Travel Light Kit", "price": "42.90", "image": "product-travel-light-kit.webp", "desc": "Physical travel kit for storage, movement and everyday carry convenience."}, {"id": "acc-03", "cat": "accessories", "name": "Essential Carry Pack", "price": "45.90", "image": "product-essential-carry-pack.webp", "desc": "Physical everyday carry pack for portable organisation and small essentials."}];
+let cart = [];
+const nav = document.querySelector('.nav');
+const menu = document.querySelector('.menu');
+if(menu) menu.addEventListener('click',()=>nav.classList.toggle('open'));
+document.querySelectorAll('[data-filter]').forEach(btn=>{btn.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const val=btn.dataset.filter;document.querySelectorAll('[data-cat]').forEach(card=>{card.style.display=val==='all'||card.dataset.cat===val?'':'none';});});});
+function renderCart(){const list=document.querySelector('[data-cart-items]');const total=document.querySelector('[data-cart-total]');const count=document.querySelector('[data-cart-count]');if(count)count.textContent=cart.length;if(!list||!total)return;if(!cart.length){list.innerHTML='<div class="cart-item">Request list is empty.</div>';total.textContent='€0.00';return;}list.innerHTML=cart.map(p=>`<div class="cart-item"><span>${p.name}</span><strong>€${p.price}</strong></div>`).join('');total.textContent='€'+cart.reduce((a,p)=>a+Number(p.price),0).toFixed(2);}
+document.querySelectorAll('[data-add]').forEach(btn=>{btn.addEventListener('click',()=>{const p=products.find(x=>x.id===btn.dataset.add);if(p)cart.push(p);renderCart();document.querySelector('.modal').classList.add('open');});});
+document.querySelectorAll('[data-cart-open]').forEach(btn=>btn.addEventListener('click',()=>{renderCart();document.querySelector('.modal').classList.add('open')}));
+document.querySelectorAll('[data-close]').forEach(btn=>btn.addEventListener('click',()=>document.querySelector('.modal').classList.remove('open')));
+const form=document.querySelector('[data-order-form]');if(form)form.addEventListener('submit',e=>{e.preventDefault();document.querySelector('[data-success]').classList.add('visible');form.reset();cart=[];renderCart();});
+renderCart();
+</script>
+<div class="support-chat" data-support-chat>
+  <div class="chat-window" role="dialog" aria-label="Support chat">
+    <div class="chat-header">
+      <div class="chat-title">
+        <strong>WDESHSW Support</strong>
+        <span>Usually replies soon</span>
+      </div>
+      <button class="chat-close" type="button" data-chat-close aria-label="Close chat">×</button>
+    </div>
+    <div class="chat-body" data-chat-body>
+      <div class="chat-message bot">How can we help you?</div>
+    </div>
+    <form class="chat-form" data-chat-form>
+      <input class="chat-input" data-chat-input type="text" placeholder="Write your question..." autocomplete="off">
+      <button class="chat-send" type="submit">Send</button>
+    </form>
+  </div>
+  <button class="chat-toggle" type="button" data-chat-toggle aria-label="Open support chat">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 6.5C5 5.12 6.12 4 7.5 4h9C17.88 4 19 5.12 19 6.5v6C19 13.88 17.88 15 16.5 15H10l-4.2 3.15A.5.5 0 0 1 5 17.75V6.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M8 8h8M8 11h5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </button>
+</div>
+
+<script>
+
+/* V61 fixed cart: add without opening modal + remove item */
+(function(){
+  let v61Cart = [];
+
+  function getProducts(){
+    try{
+      if(typeof products !== 'undefined' && Array.isArray(products)) return products;
+    }catch(e){}
+    return [];
+  }
+
+  function getText(){
+    const lang = localStorage.getItem('siteLanguage') || document.documentElement.lang || 'fr';
+    if(lang === 'en') return {
+      empty:'Your request list is empty.',
+      added:'Added to request list',
+      remove:'Remove',
+      send:'Send product request'
+    };
+    if(lang === 'de') return {
+      empty:'Ihre Anfrageliste ist leer.',
+      added:'Zur Anfrageliste hinzugefügt',
+      remove:'Entfernen',
+      send:'Produktanfrage senden'
+    };
+    return {
+      empty:'Votre liste de demande est vide.',
+      added:'Ajouté à la liste de demande',
+      remove:'Supprimer',
+      send:'Envoyer la demande'
+    };
+  }
+
+  function ensureToast(){
+    let toast = document.querySelector('[data-cart-toast]');
+    if(!toast){
+      toast = document.createElement('div');
+      toast.className = 'cart-added-toast';
+      toast.setAttribute('data-cart-toast','');
+      document.body.appendChild(toast);
+    }
+    return toast;
+  }
+
+  function showToast(){
+    const t = getText();
+    const toast = ensureToast();
+    toast.textContent = t.added;
+    toast.classList.add('visible');
+    clearTimeout(window.__v61Toast);
+    window.__v61Toast = setTimeout(() => toast.classList.remove('visible'), 1400);
+  }
+
+  function render(){
+    const t = getText();
+    const list = document.querySelector('[data-cart-items]');
+    const total = document.querySelector('[data-cart-total]');
+    const count = document.querySelector('[data-cart-count]');
+    const submit = document.querySelector('[data-order-form] button[type="submit"]');
+
+    if(count) count.textContent = String(v61Cart.length);
+    if(submit) submit.textContent = t.send;
+
+    if(!list || !total) return;
+
+    if(!v61Cart.length){
+      list.innerHTML = '<div class="cart-item">' + t.empty + '</div>';
+      total.textContent = '€0.00';
+      return;
+    }
+
+    list.innerHTML = v61Cart.map((p, i) => `
+      <div class="cart-item">
+        <div class="cart-item-main">
+          <span class="cart-item-title">${p.name}</span>
+          <strong class="cart-item-price">€${Number(p.price).toFixed(2)}</strong>
+        </div>
+        <button class="cart-remove" type="button" data-v61-remove="${i}" aria-label="${t.remove}">×</button>
+      </div>
+    `).join('');
+
+    total.textContent = '€' + v61Cart.reduce((sum,p)=>sum + Number(p.price || 0), 0).toFixed(2);
+
+    list.querySelectorAll('[data-v61-remove]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const index = Number(btn.getAttribute('data-v61-remove'));
+        v61Cart.splice(index, 1);
+        render();
+      });
+    });
+  }
+
+  function init(){
+    const productList = getProducts();
+
+    // Replace all add buttons to remove old click handlers that opened the modal.
+    document.querySelectorAll('[data-add]').forEach(oldBtn => {
+      const btn = oldBtn.cloneNode(true);
+      oldBtn.replaceWith(btn);
+
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const id = btn.getAttribute('data-add');
+        const product = productList.find(item => item.id === id);
+
+        if(product){
+          v61Cart.push({...product});
+          render();
+          showToast();
+        }
+
+        return false;
+      });
+    });
+
+    // Replace cart-open buttons to avoid duplicate handlers.
+    document.querySelectorAll('[data-cart-open]').forEach(oldBtn => {
+      const btn = oldBtn.cloneNode(true);
+      oldBtn.replaceWith(btn);
+
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        render();
+        const modal = document.querySelector('.modal');
+        if(modal) modal.classList.add('open');
+      });
+    });
+
+    // Replace close buttons to avoid duplicate handlers.
+    document.querySelectorAll('[data-close]').forEach(oldBtn => {
+      const btn = oldBtn.cloneNode(true);
+      oldBtn.replaceWith(btn);
+
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const modal = document.querySelector('.modal');
+        if(modal) modal.classList.remove('open');
+      });
+    });
+
+    // Replace form handler so sending clears this cart correctly.
+    document.querySelectorAll('[data-order-form]').forEach(oldForm => {
+      const form = oldForm.cloneNode(true);
+      oldForm.replaceWith(form);
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const success = form.querySelector('[data-success]');
+        if(success){
+          const lang = localStorage.getItem('siteLanguage') || document.documentElement.lang || 'fr';
+          success.textContent = lang === 'en'
+            ? 'Your product request has been sent successfully.'
+            : lang === 'de'
+              ? 'Ihre Produktanfrage wurde erfolgreich gesendet.'
+              : 'Votre demande de produit a été envoyée avec succès.';
+          success.classList.add('visible');
+        }
+        v61Cart = [];
+        form.reset();
+        render();
+      });
+    });
+
+    window.renderCart = render;
+    render();
+  }
+
+  // Run after the old inline script has attached its handlers.
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', () => setTimeout(init, 30));
+  }else{
+    setTimeout(init, 30);
+  }
+})();
+
+</script>
+</body></html>
